@@ -5,7 +5,7 @@ import { User, MapPin, Building, GraduationCap } from 'lucide-react';
 
 const AboutSection = () => {
   return (
-    <section id="about" className="bg-muted/30 py-16 sm:py-24">
+    <section id="about" className="bg-muted/30 py-16 sm:py-24 scroll-m-20">
       <div className="section-container">
         <h2 className="section-heading">About Me</h2>
         
@@ -29,7 +29,7 @@ const AboutSection = () => {
             </p>
           </div>
           
-          <div className="space-y-4">
+          <div className="space-y-4 stagger-animation">
             <Card className="border border-border hover:border-accent/50 transition-colors">
               <CardContent className="flex items-center gap-4 p-4">
                 <div className="bg-accent/10 p-3 rounded-full">

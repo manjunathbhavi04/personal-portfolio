@@ -5,7 +5,7 @@ import { ArrowRight, Github, Code } from 'lucide-react';
 
 const HeroSection = () => {
   return (
-    <section id="home" className="min-h-screen flex items-center pt-16 bg-gradient-to-b from-background to-muted/50">
+    <section id="home" className="min-h-screen flex items-center pt-16 bg-gradient-to-b from-background to-muted/50 scroll-m-20">
       <div className="section-container flex flex-col-reverse md:flex-row items-center justify-between gap-8">
         <div className="w-full md:w-3/5 space-y-6 animate-fade-in">
           <p className="text-accent font-medium">Hello, I'm</p>

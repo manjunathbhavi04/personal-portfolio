@@ -8,7 +8,7 @@ import { Mail, Phone, Github, Code } from 'lucide-react';
 
 const ContactSection = () => {
   return (
-    <section id="contact" className="py-16 sm:py-24">
+    <section id="contact" className="py-16 sm:py-24 scroll-m-20">
       <div className="section-container">
         <h2 className="section-heading">Get In Touch</h2>
         
@@ -19,7 +19,7 @@ const ContactSection = () => {
               I'm always open to discussing new projects and opportunities.
             </p>
             
-            <div className="space-y-4 mt-8">
+            <div className="space-y-4 mt-8 stagger-animation">
               <Card className="border hover:border-accent/50 transition-all">
                 <CardContent className="flex items-center gap-4 p-4">
                   <div className="bg-accent/10 p-3 rounded-full">

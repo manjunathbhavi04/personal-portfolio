@@ -32,3 +32,51 @@ html {
     background-position: -200% 0;
   }
 }
+
+/* Scroll animations */
+section {
+  opacity: 0;
+  transition: all 0.8s ease-out;
+  transform: translateY(30px);
+}
+
+section.animate-fade-in {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Add spacing between sections */
+section {
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+  scroll-margin-top: 4rem;
+}
+
+/* Staggered animations for child elements */
+.stagger-animation > * {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.5s ease-out, transform 0.5s ease-out;
+}
+
+.stagger-animation.animate-in > *:nth-child(1) { transition-delay: 0.1s; }
+.stagger-animation.animate-in > *:nth-child(2) { transition-delay: 0.2s; }
+.stagger-animation.animate-in > *:nth-child(3) { transition-delay: 0.3s; }
+.stagger-animation.animate-in > *:nth-child(4) { transition-delay: 0.4s; }
+.stagger-animation.animate-in > *:nth-child(5) { transition-delay: 0.5s; }
+.stagger-animation.animate-in > *:nth-child(6) { transition-delay: 0.6s; }
+
+.stagger-animation.animate-in > * {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Make animations optional based on user preference */
+@media (prefers-reduced-motion: reduce) {
+  section, 
+  .stagger-animation > * {
+    transition: none;
+    opacity: 1;
+    transform: none;
+  }
+}

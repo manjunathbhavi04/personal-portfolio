@@ -60,11 +60,11 @@ const SkillsSection = () => {
   ];
 
   return (
-    <section id="skills" className="py-16 sm:py-24">
+    <section id="skills" className="py-16 sm:py-24 scroll-m-20">
       <div className="section-container">
         <h2 className="section-heading">My Skills</h2>
         
-        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
+        <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3 stagger-animation">
           {skillCategories.map((category, index) => (
             <SkillCategory 
               key={index} 

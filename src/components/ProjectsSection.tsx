@@ -89,7 +89,8 @@ const ProjectsSection = () => {
       title: "AutoCare Pro",
       description: "A full-stack vehicle service management system",
       technologies: ["Java", "Spring Boot", "MySQL", "JPA", "Thymeleaf", "REST API"],
-      githubUrl: "#",
+      githubUrl: "https://github.com/manjunathbhavi04/AutoCare-Pro",
+      liveUrl: "https://bhavi-folio-showcase.lovable.app/",
       features: [
         "Create/manage service records",
         "Assign service advisors",
@@ -101,8 +102,8 @@ const ProjectsSection = () => {
       title: "FreeFlow Media",
       description: "YouTube-like frontend for streaming videos without ads",
       technologies: ["React", "RapidAPI", "CSS"],
-      githubUrl: "#",
-      liveUrl: "#",
+      githubUrl: "https://github.com/manjunathbhavi04/FreeFlow-Media",
+      liveUrl: "https://freeflowmedia.netlify.app/",
       features: [
         "Trending videos feed",
         "Search functionality",
@@ -114,8 +115,8 @@ const ProjectsSection = () => {
       title: "Portfolio Website",
       description: "Professional developer portfolio with React and Tailwind CSS",
       technologies: ["React", "TypeScript", "Tailwind CSS"],
-      githubUrl: "#",
-      liveUrl: "#",
+      githubUrl: "https://github.com/manjunathbhavi04/portfolio",
+      liveUrl: "https://bhavi-folio-showcase.lovable.app/",
       features: [
         "Responsive design",
         "Smooth animations",
@@ -126,7 +127,7 @@ const ProjectsSection = () => {
   ];
 
   return (
-    <section id="projects" className="bg-muted/30 py-16 sm:py-24">
+    <section id="projects" className="bg-muted/30 py-16 sm:py-24 scroll-m-20">
       <div className="section-container">
         <h2 className="section-heading">Featured Projects</h2>
         
