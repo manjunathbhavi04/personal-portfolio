@@ -27,15 +27,15 @@ const ScrollToTop = () => {
 
   return (
     <Button
-      variant="secondary"
+      variant="outline"
       size="icon"
       className={cn(
-        "fixed bottom-6 right-6 rounded-full shadow-md z-50 transition-all duration-300",
-        isVisible ? "translate-y-0 opacity-100" : "translate-y-10 opacity-0 pointer-events-none"
+        "fixed bottom-6 right-6 rounded-full shadow-lg z-50 transition-all duration-500 backdrop-blur-sm dark:bg-background/30 dark:hover:bg-accent/30 border-accent/20",
+        isVisible ? "translate-y-0 opacity-100" : "translate-y-12 opacity-0 pointer-events-none"
       )}
       onClick={scrollToTop}
     >
-      <ArrowUp size={20} />
+      <ArrowUp size={20} className="text-accent" />
     </Button>
   );
 };
