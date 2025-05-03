@@ -3,7 +3,7 @@
 ## 🚀 Live Demo
 
 Check out the live version of this portfolio here:  
-👉 [https://bhavi-folio-showcase.lovable.app/](https://bhavi-folio-showcase.lovable.app/)
+👉 [Demo](https://bhavi-folio-showcase.lovable.app/)
 
 ## How can I edit this code?
 
