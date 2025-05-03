@@ -102,6 +102,7 @@ const ProjectsSection = () => {
       title: "FreeFlow Media",
       description: "YouTube-like frontend for streaming videos without ads",
       technologies: ["React", "RapidAPI", "CSS"],
+      image: "/lovable-uploads/39fd4199-98b0-4c3f-b638-d80b60e42ea6.png",
       githubUrl: "https://github.com/manjunathbhavi04/FreeFlow-Media",
       liveUrl: "https://freeflowmedia.netlify.app/",
       features: [
@@ -115,6 +116,7 @@ const ProjectsSection = () => {
       title: "Portfolio Website",
       description: "Professional developer portfolio with React and Tailwind CSS",
       technologies: ["React", "TypeScript", "Tailwind CSS"],
+      image: "/lovable-uploads/7f5fa2ba-1e85-48ea-85d4-c93a15293fea.png",
       githubUrl: "https://github.com/manjunathbhavi04/portfolio",
       liveUrl: "https://bhavi-folio-showcase.lovable.app/",
       features: [
@@ -138,6 +140,7 @@ const ProjectsSection = () => {
               title={project.title}
               description={project.description}
               technologies={project.technologies}
+              image={project.image}
               githubUrl={project.githubUrl}
               liveUrl={project.liveUrl}
               features={project.features}
