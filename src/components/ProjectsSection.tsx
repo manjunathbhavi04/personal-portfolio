@@ -4,6 +4,8 @@ import { Card, CardContent, CardDescription, CardFooter, CardHeader, CardTitle }
 import { Badge } from '@/components/ui/badge';
 import { Button } from '@/components/ui/button';
 import { Github, ExternalLink } from 'lucide-react';
+import autoCareImage from '@/assets/autocare-project.jpg';
+import ecommerceImage from '@/assets/ecommerce-microservices.jpg';
 
 interface ProjectCardProps {
   title: string;
@@ -89,6 +91,7 @@ const ProjectsSection = () => {
       title: "AutoCare Pro",
       description: "A full-stack vehicle service management system",
       technologies: ["Java", "Spring Boot", "MySQL", "JPA", "Thymeleaf", "REST API"],
+      image: autoCareImage,
       githubUrl: "https://github.com/manjunathbhavi04/AutoCare-Pro",
       liveUrl: "https://bhavi-folio-showcase.lovable.app/",
       features: [
@@ -113,17 +116,16 @@ const ProjectsSection = () => {
       ]
     },
     {
-      title: "Portfolio Website",
-      description: "Professional developer portfolio with React and Tailwind CSS",
-      technologies: ["React", "TypeScript", "Tailwind CSS"],
-      image: "/lovable-uploads/7f5fa2ba-1e85-48ea-85d4-c93a15293fea.png",
-      githubUrl: "https://github.com/manjunathbhavi04/portfolio",
-      liveUrl: "https://bhavi-folio-showcase.lovable.app/",
+      title: "Ecommerce Microservices",
+      description: "Scalable microservices-based ecommerce platform with distributed architecture",
+      technologies: ["Java", "Spring Boot", "REST API", "Microservices", "MySQL", "Flux"],
+      image: ecommerceImage,
+      githubUrl: "https://github.com/manjunathbhavi04",
       features: [
-        "Responsive design",
-        "Smooth animations",
-        "Project showcase",
-        "Contact form"
+        "Distributed microservices architecture",
+        "Product catalog management",
+        "Order processing & payment",
+        "Flux for inter-module communication"
       ]
     }
   ];

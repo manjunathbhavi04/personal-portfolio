@@ -3,6 +3,7 @@ import React, { useState, useEffect } from 'react';
 import { Button } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
 import { MenuIcon, XIcon } from 'lucide-react';
+import logo from '@/assets/logo.png';
 
 const navLinks = [
   { name: 'Home', href: '#home' },
@@ -53,8 +54,8 @@ const Header = () => {
       )}
     >
       <div className="max-w-6xl mx-auto px-4 flex items-center justify-between">
-        <a href="#home" className="text-xl font-bold relative z-10">
-          <span className="gradient-text text-2xl">Bhavi.</span>
+        <a href="#home" className="relative z-10 flex items-center">
+          <img src={logo} alt="Bhavi Manjunath" className="h-12 w-12 rounded-full" />
         </a>
 
         {/* Desktop Navigation */}
