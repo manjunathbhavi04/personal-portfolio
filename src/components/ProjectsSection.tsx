@@ -93,7 +93,6 @@ const ProjectsSection = () => {
       technologies: ["Java", "Spring Boot", "MySQL", "JPA", "Thymeleaf", "REST API"],
       image: autoCareImage,
       githubUrl: "https://github.com/manjunathbhavi04/AutoCare-Pro",
-      liveUrl: "https://bhavi-folio-showcase.lovable.app/",
       features: [
         "Create/manage service records",
         "Assign service advisors",
@@ -120,7 +119,7 @@ const ProjectsSection = () => {
       description: "Scalable microservices-based ecommerce platform with distributed architecture",
       technologies: ["Java", "Spring Boot", "REST API", "Microservices", "MySQL", "Flux"],
       image: ecommerceImage,
-      githubUrl: "https://github.com/manjunathbhavi04",
+      githubUrl: "https://github.com/manjunathbhavi04/ecommerce-microservices",
       features: [
         "Distributed microservices architecture",
         "Product catalog management",
