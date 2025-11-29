@@ -56,6 +56,7 @@ const Header = () => {
       <div className="max-w-6xl mx-auto px-4 flex items-center justify-between">
         <a href="#home" className="relative z-10 flex items-center">
           <img src={logo} alt="Bhavi Manjunath" className="h-12 w-12 rounded-full" />
+          <span className="text-accent font-medium" >Bhavi.</span>
         </a>
 
         {/* Desktop Navigation */}
